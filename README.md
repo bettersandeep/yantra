@@ -1,5 +1,7 @@
 # yantra
 
+This repo is the first try. The hackathon entry is lekha: https://github.com/bettersandeep/lekha. The factory lives there, in the folder `yantra/`.
+
 A factory that makes software factories.
 
 A spec and a public test suite go in.
